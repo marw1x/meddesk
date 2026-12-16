@@ -27,14 +27,14 @@
     "files": {
       "asnaan": [
         {
-          "name": "Asnaan-Setup-1.2.7.exe",
-          "version": "1.2.7",
-          "size": 103399224
+          "name": "Asnaan-Setup-1.2.9.exe",
+          "version": "1.2.9",
+          "size": 103409302
         },
         {
-          "name": "Asnaan-1.2.7.apk",
-          "version": "1.2.7",
-          "size": 87551485
+          "name": "Asnaan-1.2.9.apk",
+          "version": "1.2.9",
+          "size": 87626913
         }
       ],
       "gynodesk": [
@@ -76,7 +76,8 @@
     }
   },
   "minHost": {
-    "gynodesk": "1.0.35"
+    "gynodesk": "1.0.35",
+    "asnaan": "1.2.9"
   },
   "pagesArch": {
     "clinic-desk": "x64",
